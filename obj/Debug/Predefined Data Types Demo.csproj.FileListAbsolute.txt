@@ -1,0 +1,7 @@
+C:\Users\Lenovo\source\repos\Predefined Data Types Demo\bin\Debug\Predefined Data Types Demo.exe.config
+C:\Users\Lenovo\source\repos\Predefined Data Types Demo\bin\Debug\Predefined Data Types Demo.exe
+C:\Users\Lenovo\source\repos\Predefined Data Types Demo\bin\Debug\Predefined Data Types Demo.pdb
+C:\Users\Lenovo\source\repos\Predefined Data Types Demo\obj\Debug\Predefined Data Types Demo.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\Predefined Data Types Demo\obj\Debug\Predefined Data Types Demo.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\Predefined Data Types Demo\obj\Debug\Predefined Data Types Demo.exe
+C:\Users\Lenovo\source\repos\Predefined Data Types Demo\obj\Debug\Predefined Data Types Demo.pdb
